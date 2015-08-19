@@ -24,3 +24,4 @@ The game has eight levels with five battles each. So, the player must win 40 bat
 * Battleship (5 squares)
 * Carrier (8 squares)
    
+https://en.wikipedia.org/wiki/Battleship_%281993_video_game%29
