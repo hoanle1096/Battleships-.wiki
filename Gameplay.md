@@ -5,3 +5,5 @@
 * If it is a miss then the player who called the shot must place a white peg in the corresponding hole. 
 * Once all the holes in a ship have been filled with red pegs it is sunk and the owner must announce this and which ship was sunk. The opponent will then place a red flag in one of the holes at the top of his board to keep track of how many ships have been sunk.
 * The first player to sink all the enemy's ships wins the game.  
+
+![](http://blogs-images.forbes.com/erikkain/files/2012/02/battleship-board-game.jpg)
