@@ -1,12 +1,12 @@
 # # Assets
-**Images:  ** 
+**Images:  **  
 -Battleships  
 -Explosions  
 -Targets  
 -Missiles  
 -Water  
 
-**Sounds:  **
+**Sounds:  **  
 -Explosion  
 -Water  
 -Foghorn  
