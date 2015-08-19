@@ -9,6 +9,3 @@
 ![](http://blogs-images.forbes.com/erikkain/files/2012/02/battleship-board-game.jpg)
 
 **For more detail about player interactions and visual representation follow the link below.**
-
-
-
