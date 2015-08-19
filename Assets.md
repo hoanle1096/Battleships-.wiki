@@ -1,15 +1,15 @@
 # # Assets
-**Images:  **  
+## Images:  
 -Battleships  
 -Explosions  
 -Targets  
 -Missiles  
 -Water  
 
-**Sounds:  **  
+## Sounds:   
 -Explosion  
 -Water  
 -Foghorn  
 
-**Environment/Playing Field:**  
+## Environment/Playing Field:
 -Water w/ Markers and Positions
