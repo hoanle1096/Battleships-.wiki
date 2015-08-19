@@ -1,5 +1,4 @@
-
-  ## Cannons 
+ ## Cannons 
 * are the most notable weapons of combatant ships. The user can attack an enemy vessel by aiming the sight and pushing the button.
 
 ## Torpedoes 
